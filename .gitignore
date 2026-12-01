@@ -70,6 +70,11 @@ web_modules/
 .env.*
 !.env.example
 
+# SQLite database
+*.db
+*.db-wal
+*.db-shm
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache

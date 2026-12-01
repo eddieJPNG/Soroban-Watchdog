@@ -1,0 +1,15 @@
+[package]
+name = "watchdog_target"
+version = "0.1.0"
+authors = ["Edson Rocha da silva"]
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[dependencies]
+soroban-sdk = { version = "22", features = ["testutils"] }
+
+[profile.release]
+opt-level = 3
